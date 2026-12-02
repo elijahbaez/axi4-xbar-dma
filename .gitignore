@@ -1,0 +1,55 @@
+# Vivado & xsim generated artifacts
+.Xil/
+xsim.dir/
+work/
+*.jou
+*.log
+*.pb
+*.str
+*.wdb
+*.wcfg
+*.backup.jou
+*.backup.log
+vivado*.jou
+vivado*.log
+vivado_pid*.str
+webtalk*
+*.bit
+*.ltx
+*.dcp
+*.rpt
+*.bin
+*.mcs
+*.prm
+build/
+synth/
+impl/
+out/
+
+# SymbiYosys & formal verification outputs
+*_bmc/
+*_prove/
+*_cover/
+*_live/
+dv/formal/work/
+dv/formal/xbar_formal/
+dv/formal/async_fifo_formal/
+*.sqlite
+*.vcd
+*.fst
+*.ghw
+*.smt2
+*.yw
+*.aiw
+
+# Verilator / C++ build artifacts
+obj_dir/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
