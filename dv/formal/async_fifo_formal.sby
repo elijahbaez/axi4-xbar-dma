@@ -1,0 +1,27 @@
+[tasks]
+bmc
+prove
+cover
+
+[options]
+multiclock on
+bmc: mode bmc
+bmc: depth 22
+prove: mode prove
+prove: depth 12
+cover: mode cover
+cover: depth 40
+
+[engines]
+smtbmc bitwuzla
+
+[script]
+bmc: read -formal -sv async_axis_fifo.sv async_fifo_sva.sv async_fifo_formal_tb.sv
+prove: read -formal -sv -DFORMAL_INDUCT async_axis_fifo.sv async_fifo_sva.sv async_fifo_formal_tb.sv
+cover: read -formal -sv async_axis_fifo.sv async_fifo_sva.sv async_fifo_formal_tb.sv
+prep -top async_fifo_formal_tb
+
+[files]
+../../rtl/async_axis_fifo.sv
+../sva/async_fifo_sva.sv
+async_fifo_formal_tb.sv
